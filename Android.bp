@@ -2284,7 +2284,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/btaudio_offload_if.so",
             ],
@@ -2318,7 +2318,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so",
             ],
@@ -2352,7 +2352,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so",
             ],
@@ -2388,7 +2388,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libacdb-fts.so",
             ],
@@ -2416,7 +2416,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libacdbloader.so",
             ],
@@ -2449,7 +2449,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libacdbrtac.so",
             ],
@@ -2477,7 +2477,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libadiertac.so",
             ],
@@ -2505,7 +2505,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libadm.so",
             ],
@@ -2532,7 +2532,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libaudcal.so",
             ],
@@ -2559,7 +2559,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libbluetooth_audio_session_qti.so",
             ],
@@ -2591,7 +2591,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libbluetooth_audio_session_qti_2_1.so",
             ],
@@ -2625,7 +2625,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libcapiv2svacnn.so",
             ],
@@ -2651,7 +2651,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libcapiv2svarnn.so",
             ],
@@ -2677,7 +2677,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libcapiv2vop.so",
             ],
@@ -2703,7 +2703,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libgcs-calwrapper.so",
             ],
@@ -2729,7 +2729,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libgcs-ipc.so",
             ],
@@ -2756,7 +2756,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libgcs-osal.so",
             ],
@@ -2781,7 +2781,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libgcs.so",
             ],
@@ -2809,7 +2809,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/liblistensoundmodel2.so",
             ],
@@ -2835,7 +2835,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libmulawdec.so",
             ],
@@ -2859,7 +2859,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/libqtigef.so",
             ],
@@ -2885,7 +2885,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/soundfx/libasphere.so",
             ],
@@ -2912,7 +2912,7 @@ cc_prebuilt_library_shared {
         none: true,
     },
     target: {
-        android_arm: {
+        android_arm64: {
             srcs: [
                 "proprietary/vendor/lib64/soundfx/libshoebox.so",
             ],
