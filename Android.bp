@@ -2286,7 +2286,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/btaudio_offload_if.so",
+                "proprietary/vendor/lib64/btaudio_offload_if.so",
             ],
             shared_libs: [
                 "libbase",
@@ -2306,7 +2306,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2320,7 +2320,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so",
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.0-impl.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -2339,7 +2339,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -2354,7 +2354,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so",
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_audio@2.1-impl.so",
             ],
             shared_libs: [
                 "android.hardware.audio.common@5.0",
@@ -2375,7 +2375,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     relative_install_path: "hw",
     prefer: true,
     soc_specific: true,
@@ -2390,7 +2390,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libacdb-fts.so",
+                "proprietary/vendor/lib64/libacdb-fts.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2404,7 +2404,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2418,7 +2418,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libacdbloader.so",
+                "proprietary/vendor/lib64/libacdbloader.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2437,7 +2437,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2451,7 +2451,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libacdbrtac.so",
+                "proprietary/vendor/lib64/libacdbrtac.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2465,7 +2465,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2479,7 +2479,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libadiertac.so",
+                "proprietary/vendor/lib64/libadiertac.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2493,7 +2493,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2507,7 +2507,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libadm.so",
+                "proprietary/vendor/lib64/libadm.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2520,7 +2520,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2534,7 +2534,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libaudcal.so",
+                "proprietary/vendor/lib64/libaudcal.so",
             ],
             shared_libs: [
                 "libutils",
@@ -2547,7 +2547,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2561,7 +2561,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libbluetooth_audio_session_qti.so",
+                "proprietary/vendor/lib64/libbluetooth_audio_session_qti.so",
             ],
             shared_libs: [
                 "vendor.qti.hardware.bluetooth_audio@2.0",
@@ -2579,7 +2579,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2593,7 +2593,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libbluetooth_audio_session_qti_2_1.so",
+                "proprietary/vendor/lib64/libbluetooth_audio_session_qti_2_1.so",
             ],
             shared_libs: [
                 "vendor.qti.hardware.bluetooth_audio@2.1",
@@ -2613,7 +2613,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2627,7 +2627,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libcapiv2svacnn.so",
+                "proprietary/vendor/lib64/libcapiv2svacnn.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2639,7 +2639,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2653,7 +2653,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libcapiv2svarnn.so",
+                "proprietary/vendor/lib64/libcapiv2svarnn.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2665,7 +2665,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2679,7 +2679,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libcapiv2vop.so",
+                "proprietary/vendor/lib64/libcapiv2vop.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2691,7 +2691,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2705,7 +2705,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libgcs-calwrapper.so",
+                "proprietary/vendor/lib64/libgcs-calwrapper.so",
             ],
             shared_libs: [
                 "libgcs-osal",
@@ -2717,7 +2717,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2731,7 +2731,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libgcs-ipc.so",
+                "proprietary/vendor/lib64/libgcs-ipc.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2744,7 +2744,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2758,7 +2758,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libgcs-osal.so",
+                "proprietary/vendor/lib64/libgcs-osal.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2769,7 +2769,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2783,7 +2783,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libgcs.so",
+                "proprietary/vendor/lib64/libgcs.so",
             ],
             shared_libs: [
                 "libgcs-osal",
@@ -2797,7 +2797,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2811,7 +2811,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/liblistensoundmodel2.so",
+                "proprietary/vendor/lib64/liblistensoundmodel2.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2823,7 +2823,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2837,7 +2837,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libmulawdec.so",
+                "proprietary/vendor/lib64/libmulawdec.so",
             ],
             shared_libs: [
                 "libc++",
@@ -2847,7 +2847,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2861,7 +2861,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/libqtigef.so",
+                "proprietary/vendor/lib64/libqtigef.so",
             ],
             shared_libs: [
                 "liblog",
@@ -2873,7 +2873,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     prefer: true,
     soc_specific: true,
 }
@@ -2887,7 +2887,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/soundfx/libasphere.so",
+                "proprietary/vendor/lib64/soundfx/libasphere.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2899,7 +2899,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     relative_install_path: "soundfx",
     prefer: true,
     soc_specific: true,
@@ -2914,7 +2914,7 @@ cc_prebuilt_library_shared {
     target: {
         android_arm: {
             srcs: [
-                "proprietary/vendor/lib/soundfx/libshoebox.so",
+                "proprietary/vendor/lib64/soundfx/libshoebox.so",
             ],
             shared_libs: [
                 "libcutils",
@@ -2926,7 +2926,7 @@ cc_prebuilt_library_shared {
             ],
         },
     },
-    compile_multilib: "32",
+    compile_multilib: "64",
     relative_install_path: "soundfx",
     prefer: true,
     soc_specific: true,
